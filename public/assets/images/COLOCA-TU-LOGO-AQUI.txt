@@ -1,0 +1,1 @@
+Coloca logo.png aquí. Solo aparecerá en Inicio y Login.
